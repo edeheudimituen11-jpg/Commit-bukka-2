@@ -6,20 +6,20 @@ const WHATSAPP = "234XXXXXXXXXX"; // 234 then the number, no + or spaces
 const RESTAURANT = "Commint Bukka";
 
 const PHOTOS = {
-  "hero": "jollof-rice.jpg",
-  "jollof-rice": "jollof-rice.jpg",
-  "fried-rice": "fried-rice.jpg",
-  "ofada-rice": "ofada-rice.jpg",
-  "amala": "amala.jpg",
+  "hero": "file_000000001f909210bac61d8bbbe9f836~11.jpg",
+  "jollof-rice": "file_000000001f909210bac61d8bbbe9f836~11.jpg",
+  "fried-rice": "file_000000001f909210bac61d8bbbe9f836~3.jpg",
+  "ofada-rice": "file_000000001f909210bac61d8bbbe9f836~12.jpg",
+  "amala": "file_000000001f909210bac61d8bbbe9f836~10.jpg",
   "pounded-yam-egusi": "pounded-yam-egusi.jpg",
-  "pepper-soup": "pepper-soup.jpg",
-  "grilled-chicken": "grilled-chicken.jpg",
-  "peppered-fish": "peppered-fish.jpg",
-  "moi-moi": "moi-moi.jpg",
-  "plantain": "plantain.jpg",
-  "zobo": "zobo.jpg",
-  "chapman": "chapman.jpg",
-  "water": "water.jpg",
+  "pepper-soup": "file_000000001f909210bac61d8bbbe9f836~9.jpg",
+  "grilled-chicken": "file_000000001f909210bac61d8bbbe9f836~7.jpg",
+  "peppered-fish": "file_000000001f909210bac61d8bbbe9f836~8.jpg",
+  "moi-moi": "file_000000001f909210bac61d8bbbe9f836~6.jpg",
+  "plantain": "file_000000001f909210bac61d8bbbe9f836~5.jpg",
+  "zobo": "file_000000001f909210bac61d8bbbe9f836~4.jpg",
+  "chapman": "file_000000001f909210bac61d8bbbe9f836.jpg",
+  "water": "file_000000001f909210bac61d8bbbe9f836~2.jpg",
 };
 
 const HERO_IMG = "images/" + PHOTOS["hero"];
